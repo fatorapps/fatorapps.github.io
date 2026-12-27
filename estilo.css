@@ -1,5 +1,5 @@
 @font-face{font-family:"Schibsted Grotesk";src:url(fonte.woff2) format("woff2");font-weight:400 900;font-display:swap}
-:root{--tinta:#12231d;--suave:#4c5d56;--verde:#0b6351;--escuro:#073f34;--fundo:#fff;--linha:#cfdad5;--celula:#fff3b8;--celula-b:#d9b93a;--azul:#12476b;--vinho:#8e2c4e}
+:root{--tinta:#12231d;--suave:#4c5d56;--verde:#0b6351;--escuro:#073f34;--fundo:#fff;--linha:#cfdad5;--celula:#fff3b8;--celula-b:#d9b93a;--azul:#12476b;--vinho:#8e2c4e;--uva:#3f3768}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--fundo);color:var(--tinta);font:400 18px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
@@ -85,3 +85,6 @@ details p{margin:10px 0 0}
 @media(max-width:560px){body{font-size:17px}.conta{padding:18px}.campos{grid-template-columns:repeat(2,minmax(0,1fr))}.formula .campo{width:calc(50% - 7px)}.formula .op{display:none}.saida{font-size:28px}.duas{gap:0}.duas ul{margin:0}.canais{grid-template-columns:minmax(0,1fr)}.topo nav{gap:18px;font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 [hidden]{display:none!important}
+.abre.uva{background:var(--uva)}
+#conta-horas .campo{justify-content:flex-end}
+@media(max-width:560px){.campo input[type=time]{font-size:18px;padding:8px}}
