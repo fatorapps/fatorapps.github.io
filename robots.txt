@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fatorapps.com.br/sitemap.xml
