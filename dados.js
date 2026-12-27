@@ -10,7 +10,7 @@ var DADOS = {
   linkImpressao3d:  "",
 
   precoConfeitaria: "R$ 47",
-  linkConfeitaria:  "",
+  linkConfeitaria:  "https://pay.hotmart.com/A109225197A",
 
   linkApp: ""   // link da Google Play, quando o aplicativo estiver publicado
 };
