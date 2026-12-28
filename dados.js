@@ -28,7 +28,7 @@ var DADOS = {
   linkObra:  "https://pay.hotmart.com/T109243536A",
 
   precoMei: "R$ 47",
-  linkMei:  "",   // cole aqui o link de pagamento da Hotmart
+  linkMei:  "https://pay.hotmart.com/R109250180G",
 
   precoCurso: "R$ 97",
   linkCurso:  "",   // cole aqui só depois de gravar e publicar as aulas
