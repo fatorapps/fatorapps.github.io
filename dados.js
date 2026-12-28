@@ -7,7 +7,7 @@ var DADOS = {
   linkHoras:  "https://pay.hotmart.com/X9355513N",
 
   precoImpressao3d: "R$ 39",
-  linkImpressao3d:  "",
+  linkImpressao3d:  "https://pay.hotmart.com/A109225583I",
 
   precoConfeitaria: "R$ 47",
   linkConfeitaria:  "https://pay.hotmart.com/A109225197A",
