@@ -23,6 +23,11 @@
       if (r >= 0) return [real(r), "Não acaba", "Já empata"];
       return [real(r), v.a <= 0 ? "Já acabou" : meses(Math.floor(v.a / -r)), real(-r) + " por mês"];
     },
+    mei: function (v) {
+      if (v.b < 1 || v.c < v.b || v.c > 12 || v.b % 1 || v.c % 1 || v.d <= 0) return null;
+      var lim = v.d / 12 * v.c, resta = Math.max(0, lim - v.a), falta = v.c - v.b;
+      return [real(v.a / v.b * v.c), v.a > lim ? "Passou " + real(v.a - lim) : real(resta), falta ? real(resta / falta) : "Ano fechado"];
+    },
     pessoal: function (v) {
       var a = prazo(v.a, v.b / 100, v.c), b = prazo(v.a, v.b / 100, v.c * 1.2);
       return [a ? meses(a[0]) : "Nunca acaba", a ? real(a[1]) : "Sem fim", b ? meses(b[0]) : "Nunca acaba"];

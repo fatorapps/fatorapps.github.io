@@ -27,5 +27,11 @@ var DADOS = {
   precoObra: "R$ 47",
   linkObra:  "https://pay.hotmart.com/T109243536A",
 
+  precoMei: "R$ 47",
+  linkMei:  "",   // cole aqui o link de pagamento da Hotmart
+
+  precoCurso: "R$ 97",
+  linkCurso:  "",   // cole aqui só depois de gravar e publicar as aulas
+
   linkApp: ""   // link da Google Play, quando o aplicativo estiver publicado
 };
