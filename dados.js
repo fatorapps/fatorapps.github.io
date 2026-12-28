@@ -3,31 +3,31 @@
 // Não use o link da página do produto: ele traria o cliente de volta para este site.
 // Sem link, o botão mostra "Em breve".
 var DADOS = {
-  precoHoras: "R$ 47",
+  precoHoras: "R$ 19",
   linkHoras:  "https://pay.hotmart.com/X9355513N",
 
-  precoImpressao3d: "R$ 39",
+  precoImpressao3d: "R$ 35",
   linkImpressao3d:  "https://pay.hotmart.com/A109225583I",
 
-  precoConfeitaria: "R$ 47",
+  precoConfeitaria: "R$ 36",
   linkConfeitaria:  "https://pay.hotmart.com/A109225197A",
 
-  precoCaixa: "R$ 37",
+  precoCaixa: "R$ 35",
   linkCaixa:  "https://pay.hotmart.com/L109242875G",
 
-  precoPessoal: "R$ 27",
+  precoPessoal: "R$ 19",
   linkPessoal:  "https://pay.hotmart.com/K109243733K",
 
-  precoEstoque: "R$ 47",
+  precoEstoque: "R$ 35",
   linkEstoque:  "https://pay.hotmart.com/M109243032J",
 
   precoVendas: "R$ 37",
   linkVendas:  "https://pay.hotmart.com/Q109243473D",
 
-  precoObra: "R$ 47",
+  precoObra: "R$ 35",
   linkObra:  "https://pay.hotmart.com/T109243536A",
 
-  precoMei: "R$ 45",
+  precoMei: "R$ 24",
   linkMei:  "https://pay.hotmart.com/R109250180G",
 
   precoFaturamento: "R$ 37",
