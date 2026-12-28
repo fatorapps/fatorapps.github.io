@@ -13,19 +13,19 @@ var DADOS = {
   linkConfeitaria:  "https://pay.hotmart.com/A109225197A",
 
   precoCaixa: "R$ 37",
-  linkCaixa:  "",
+  linkCaixa:  "https://pay.hotmart.com/L109242875G",
 
   precoPessoal: "R$ 27",
-  linkPessoal:  "",
+  linkPessoal:  "https://pay.hotmart.com/K109243733K",
 
   precoEstoque: "R$ 47",
-  linkEstoque:  "",
+  linkEstoque:  "https://pay.hotmart.com/M109243032J",
 
   precoVendas: "R$ 37",
-  linkVendas:  "",
+  linkVendas:  "https://pay.hotmart.com/Q109243473D",
 
   precoObra: "R$ 47",
-  linkObra:  "",
+  linkObra:  "https://pay.hotmart.com/T109243536A",
 
   linkApp: ""   // link da Google Play, quando o aplicativo estiver publicado
 };
