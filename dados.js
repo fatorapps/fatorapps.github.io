@@ -30,6 +30,9 @@ var DADOS = {
   precoMei: "R$ 45",
   linkMei:  "https://pay.hotmart.com/R109250180G",
 
+  precoFaturamento: "R$ 37",
+  linkFaturamento:  "",   // cole aqui o link de pagamento da Hotmart
+
   precoCurso: "R$ 97",
   linkCurso:  "",   // cole aqui só depois de gravar e publicar as aulas
 

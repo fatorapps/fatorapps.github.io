@@ -28,6 +28,10 @@
       var lim = v.d / 12 * v.c, resta = Math.max(0, lim - v.a), falta = v.c - v.b;
       return [real(v.a / v.b * v.c), v.a > lim ? "Passou " + real(v.a - lim) : real(resta), falta ? real(resta / falta) : "Ano fechado"];
     },
+    fat: function (v) {
+      var t = v.a + v.b + v.c + v.d;
+      return [real(v.a + v.b), real(v.c), t > 110000 ? "Passou " + real(t - 110000) : real(110000 - t)];
+    },
     pessoal: function (v) {
       var a = prazo(v.a, v.b / 100, v.c), b = prazo(v.a, v.b / 100, v.c * 1.2);
       return [a ? meses(a[0]) : "Nunca acaba", a ? real(a[1]) : "Sem fim", b ? meses(b[0]) : "Nunca acaba"];
