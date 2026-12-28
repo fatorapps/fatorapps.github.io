@@ -27,7 +27,7 @@ var DADOS = {
   precoObra: "R$ 47",
   linkObra:  "https://pay.hotmart.com/T109243536A",
 
-  precoMei: "R$ 47",
+  precoMei: "R$ 45",
   linkMei:  "https://pay.hotmart.com/R109250180G",
 
   precoCurso: "R$ 97",
