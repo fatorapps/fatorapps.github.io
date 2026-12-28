@@ -88,3 +88,11 @@ details p{margin:10px 0 0}
 .abre.uva{background:var(--uva)}
 #conta-horas .campo{justify-content:flex-end}
 @media(max-width:560px){.campo input[type=time]{font-size:18px;padding:8px}}
+.gt{font-size:24px;margin:40px 0 18px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:32px 28px}
+.pl{display:flex;flex-direction:column;gap:8px;color:var(--tinta);text-decoration:none}
+.pl .cx{display:block;background:var(--cor);height:190px;overflow:hidden;padding:18px 0 0 18px}
+.pl .cx img{display:block;width:420px;max-width:none;height:auto}
+.pl strong{font-size:21px;line-height:1.2;margin-top:6px}
+.pl:hover strong{text-decoration:underline}
+.pl b{font-size:20px;color:var(--verde)}
