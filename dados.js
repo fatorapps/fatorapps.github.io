@@ -34,10 +34,10 @@ var DADOS = {
   linkFaturamento:  "https://pay.hotmart.com/F109251792X",
 
   precoEbook: "R$ 37",
-  linkEbook:  "",   // cole aqui o link de pagamento da Hotmart
+  linkEbook:  "https://pay.hotmart.com/O109253339H",
 
   precoReceitas: "R$ 39",
-  linkReceitas:  "",   // cole aqui o link de pagamento da Hotmart
+  linkReceitas:  "https://pay.hotmart.com/K109253755I",
 
   precoCurso: "R$ 97",
   linkCurso:  "",   // cole aqui só depois de gravar e publicar as aulas
