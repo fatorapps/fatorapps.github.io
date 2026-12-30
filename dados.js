@@ -41,6 +41,8 @@ var DADOS = {
 
   precoLeads: "R$ 197",
   linkLeads:  "",   // cole aqui o link de pagamento da Hotmart
+  pixelMeta:  "",   // número do pixel da Meta (só os algarismos), para medir os anúncios de /app-lead
+  whatsLeads: "",   // WhatsApp de atendimento, só algarismos com 55 e DDD. Vazio: o botão não aparece
 
   precoCurso: "R$ 97",
   linkCurso:  "",   // cole aqui só depois de gravar e publicar as aulas
